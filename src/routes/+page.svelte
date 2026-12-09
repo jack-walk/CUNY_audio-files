@@ -111,8 +111,8 @@
 </svelte:head>
 
 <StoryHeader
-  headline="My summer as the news apps intern at Reuters!"
-  accentText="Reuters!"
+  headline="Jack Walker vs. Audio Files"
+  accentText="Audio Files"
   subheadline="From June to September, I wrote code, visualized data, and more."
   byline="By <strong><a href='https://jackwalker.xyz'>Jack Walker</a></strong> | September 28, 2026"
   imageSrc="/sign-2.JPG"
@@ -136,11 +136,11 @@
   mediaTopOffset="0.5rem"
   videos={[
     {
-      title: 'Day in my life',
-      src: '/videos/linkedin.mp4',
-      poster: '/videos/linkedin-poster.jpg',
+      title: 'A chat about birding',
+      src: '/videos/birding.mp4',
+      poster: '/videos/homepage-scroll.gif',
       cover: true,
-      caption: 'A day in my life!',
+      caption: 'Talking about BIRDS!',
     },
   ]}
 >
@@ -214,7 +214,22 @@
       engagement data from an internal Reuters API, then using Svelte to
       visualize and style the interactive across mobile and desktop formats.
     </p>
+  </ArticleBody>
+</VerticalVideoStack>
 
+<VerticalVideoStack
+  mediaTopOffset="0.5rem"
+  videos={[
+    {
+      title: 'Gender-affirming care rally',
+      src: '/videos/trans-care.mp4',
+      poster: '/videos/trending-poster.jpg',
+      cover: true,
+      caption: 'A rally for gender-affirming care.',
+    },
+  ]}
+>
+  <ArticleBody>
     <p>
       I also developed an embed that allowed our homepage team to feature two
       charts side by side. Check out the <a
