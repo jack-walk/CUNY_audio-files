@@ -10,28 +10,28 @@
 
   const sampleCards = [
     {
-      outlet: 'Reuters',
+      outlet: 'The Advocate',
       title:
-        'Who likes Flock cameras? Reuters/Ipsos polled 1,000 Americans to find out',
-      href: 'https://www.reuters.com/world/us/who-likes-flock-ai-cameras-reutersipsos-polled-1000-americans-find-out-2026-09-11/',
+        'Men\'s knitting groups are helping male crafters fit in',
+      href: 'https://www.advocate.com/news/culture/mens-knitting-groups-nyc',
     },
     {
       outlet: 'The Advocate',
       title:
-        '‘Honor your oath’: Hundreds confront NYU Langone hospital over cuts to trans youth care',
-      href: 'https://www.advocate.com/health/transgender-health/nyu-langone-protest-trans-youth',
-    },
-    {
-      outlet: 'Github',
-      title:
-        'Marine Park residents have worried about aging trees for years. Are parks officials listening?',
-      href: 'https://jack-walk.github.io/marine-park-trees/',
+        'These Wikipedia editors are fighting to preserve queer history',
+      href: 'https://www.advocate.com/news/culture/lgbtq-wikipedia-editor-conference-montreal',
     },
     {
       outlet: 'The Advocate',
       title:
-        'Dutch prime minister, Zohran Mamdani visit LGBTQ+ archive — and hear from young New Yorkers it serves',
-      href: 'https://www.advocate.com/news/zohran-mamdani-rob-jetten-lgbtq',
+        'New York City giving HIV care supplies straight to communities',
+      href: 'https://www.advocate.com/health/hiv/nyc-world-aids-day-initiatives',
+    },
+    {
+      outlet: 'The Advocate',
+      title:
+        'Interview archive tells the story of New York AIDS activism',
+      href: 'https://www.advocate.com/news/culture/act-up-oral-history-project',
     },
   ];
 
@@ -113,9 +113,9 @@
 <StoryHeader
   headline="Jack Walker vs. Audio Files"
   accentText="Audio Files"
-  subheadline="From June to September, I wrote code, visualized data, and more."
-  byline="By <strong><a href='https://jackwalker.xyz'>Jack Walker</a></strong> | September 28, 2026"
-  imageSrc="static/photos/in-the-stu.jpg"
+  subheadline="Producing. Hosting. Reporting. Mingling. I really did it all."
+  byline="By <strong><a href='https://jackwalker.xyz'>Jack Walker</a></strong> | December TK, 2026"
+  imageSrc="/photos/in-the-stu.jpg"
   imageAlt="Two people in a radio studio smile at the camera."
 />
 
