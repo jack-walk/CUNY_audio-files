@@ -115,7 +115,7 @@
   accentText="Audio Files"
   subheadline="Producing. Hosting. Reporting. Mingling. I really did it all."
   byline="By <strong><a href='https://jackwalker.xyz'>Jack Walker</a></strong> | December TK, 2026"
-  imageSrc="/photos/in-the-stu.jpg"
+  imageSrc="/photos/in-the-stu-2.jpeg"
   imageAlt="Two people in a radio studio smile at the camera."
 />
 
@@ -138,7 +138,6 @@
     {
       title: 'A chat about birding',
       src: '/videos/birding.mp4',
-      poster: '/videos/homepage-scroll.gif',
       cover: true,
       caption: 'Talking about BIRDS!',
     },
@@ -188,19 +187,7 @@
   </ArticleBody>
 </VerticalVideoStack>
 
-<VerticalVideoStack
-  mediaTopOffset="0.5rem"
-  videos={[
-    {
-      title: 'Trending stories embed',
-      src: '/videos/trending.mp4',
-      poster: '/videos/trending-poster.jpg',
-      ratio: '3 / 4',
-      darkFrame: true,
-      caption: "Look! It's my trending stories embed!",
-    },
-  ]}
->
+<NarrativeRail align="wide" compact={true}>
   <ArticleBody>
     <h3 class="section-header">Interactive web embeds</h3>
     <p>
@@ -214,8 +201,7 @@
       engagement data from an internal Reuters API, then using Svelte to
       visualize and style the interactive across mobile and desktop formats.
     </p>
-  </ArticleBody>
-</VerticalVideoStack>
+  </ArticleBody></NarrativeRail>
 
 <VerticalVideoStack
   mediaTopOffset="0.5rem"
@@ -223,7 +209,6 @@
     {
       title: 'Gender-affirming care rally',
       src: '/videos/trans-care.mp4',
-      poster: '/videos/trending-poster.jpg',
       cover: true,
       caption: 'A rally for gender-affirming care.',
     },
