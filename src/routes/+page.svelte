@@ -116,7 +116,7 @@
   subheadline="From June to September, I wrote code, visualized data, and more."
   byline="By <strong><a href='https://jackwalker.xyz'>Jack Walker</a></strong> | September 28, 2026"
   imageSrc="static/photos/in-the-stu.jpg"
-  imageAlt="Reuters sign on a building"
+  imageAlt="Two people in a radio studio smile at the camera."
 />
 
 <NarrativeRail align="wide" compact={true}>
