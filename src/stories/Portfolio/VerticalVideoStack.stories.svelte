@@ -15,7 +15,11 @@
 <Story name="Default" asChild>
   <VerticalVideoStack
     videos={[
-      { title: 'Trending clip', src: '/videos/trending.mp4' },
+      {
+        title: 'Trending clip',
+        src: '/videos/trending.mp4',
+        credit: 'Jack Walker',
+      },
       { title: 'Second vertical clip', src: '/videos/trending-2.mp4' },
     ]}
   >

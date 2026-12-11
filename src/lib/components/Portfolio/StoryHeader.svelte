@@ -14,6 +14,7 @@ Useful as an intro block below the top hero/nav.
     byline = '',
     imageSrc = '',
     imageAlt = '',
+    imageCredit = '',
     accentText = '',
   } = $props();
 
@@ -34,6 +35,9 @@ Useful as an intro block below the top hero/nav.
     {#if resolvedImage}
       <div class="story-header__media">
         <img src={resolvedImage} alt={imageAlt || headline} />
+        {#if imageCredit}
+          <p class="story-header__credit">({imageCredit})</p>
+        {/if}
       </div>
     {/if}
 
@@ -93,6 +97,10 @@ Useful as an intro block below the top hero/nav.
     object-position: 40% center;
   }
 
+  .story-header__media {
+    position: relative;
+  }
+
   .story-header__content {
     min-width: 0;
     max-width: 42rem;
@@ -110,6 +118,18 @@ Useful as an intro block below the top hero/nav.
 
   .headline-accent {
     color: #d64000;
+  }
+
+  .story-header__credit {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: var(--spacing-xxs);
+    color: var(--color-medium-gray);
+    font-family: var(--font-sans);
+    font-size: var(--font-size-xs);
+    font-style: italic;
+    line-height: var(--leading-caption);
   }
 
   .subheadline {

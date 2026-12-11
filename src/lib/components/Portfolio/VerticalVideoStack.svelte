@@ -89,8 +89,15 @@ keeping article text in the right narrative rail.
             </video>
           {/if}
         </div>
-        {#if video.caption}
-          <figcaption>{video.caption}</figcaption>
+        {#if video.caption || video.credit}
+          <figcaption class="video-meta">
+            {#if video.caption}
+              <span class="video-caption">{video.caption}</span>
+            {/if}
+            {#if video.credit}
+              <span class="video-credit">({video.credit})</span>
+            {/if}
+          </figcaption>
         {/if}
       </figure>
     {/each}
@@ -224,6 +231,18 @@ keeping article text in the right narrative rail.
     font-size: var(--font-size-xs);
     line-height: var(--leading-caption);
     opacity: var(--opacity-hover-faint);
+  }
+
+  .video-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--spacing-xxs);
+  }
+
+  .video-credit {
+    font-size: var(--font-size-xs);
+    font-style: italic;
   }
 
   .video-stack-rail__content {

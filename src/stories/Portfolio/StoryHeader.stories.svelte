@@ -14,6 +14,7 @@
       byline: 'By Jack Walker · September 2026',
       imageSrc: '/photos/parks-harlem-03.jpg',
       imageAlt: 'A neighborhood street with mature trees.',
+      imageCredit: 'Irene Adeline Milanez',
     },
   });
 </script>

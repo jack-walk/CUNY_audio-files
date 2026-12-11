@@ -47,7 +47,7 @@ USAGE EXAMPLE:
         <span class="caption">{caption}</span>
       {/if}
       {#if credit}
-        <span class="credit">{credit}</span>
+        <span class="credit">({credit})</span>
       {/if}
     </figcaption>
   {/if}

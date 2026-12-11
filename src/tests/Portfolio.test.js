@@ -215,6 +215,18 @@ describe('StoryHeader', () => {
       'news applications intern'
     );
   });
+
+  it('renders a header photo credit', () => {
+    render(StoryHeader, {
+      props: {
+        headline: 'A credited header',
+        imageSrc: '/photos/header.jpg',
+        imageCredit: 'Irene Adeline Milanez',
+      },
+    });
+
+    expect(screen.getByText('(Irene Adeline Milanez)')).toBeTruthy();
+  });
 });
 
 describe('ChartsDropdown', () => {
@@ -325,6 +337,25 @@ describe('VerticalVideoStack', () => {
       'poster',
       '/videos/trending-poster.jpg'
     );
+  });
+
+  it('renders a video credit', () => {
+    render(VerticalVideoStack, {
+      props: {
+        videos: [
+          {
+            title: 'Birding clip',
+            src: '/videos/birding.mp4',
+            caption: 'Talking about BIRDS!',
+            credit: 'Marianna Schultz',
+          },
+        ],
+      },
+    });
+
+    const meta = screen.getByText('Talking about BIRDS!').closest('figcaption');
+    expect(meta?.textContent).toContain('(Marianna Schultz)');
+    expect(meta?.textContent).not.toContain('·');
   });
 
   it('supports a light video frame', () => {
