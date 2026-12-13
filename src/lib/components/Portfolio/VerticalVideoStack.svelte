@@ -258,6 +258,11 @@ keeping article text in the right narrative rail.
     object-fit: cover;
   }
 
+  .video-card video:fullscreen,
+  .video-card video:-webkit-full-screen {
+    object-fit: contain;
+  }
+
   .video-frame--dark video,
   .video-frame--dark iframe,
   .video-frame--dark img {
