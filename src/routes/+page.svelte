@@ -282,7 +282,7 @@
         in this piece, and I think my voice for radio had improved a lot already 
         by this point in the semester. This was another piece that got picked up 
         by 
-        <a href=”https://www.advocate.com/news/culture/lgbtq-wikipedia-editor-conference-montreal”>The Advocate</a>!
+        <a href=”https://www.advocate.com/news/culture/lgbtq-wikipedia-editor-conference-montreal”><i>The Advocate</i></a>!
       </p>
     </ArticleBody>
   </DetailDropdown>
