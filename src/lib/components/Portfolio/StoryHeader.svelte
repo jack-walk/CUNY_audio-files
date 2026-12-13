@@ -166,15 +166,21 @@ Useful as an intro block below the top hero/nav.
   @media (max-width: 1023px) {
     .story-header {
       grid-template-columns: 1fr;
-      gap: var(--spacing-sm);
+      gap: var(--spacing-md);
       width: min(100% - (var(--spacing-sm) * 2), var(--max-width-narrative));
-      padding: var(--spacing-sm) 0 0;
+      padding: var(--spacing-md) 0 0;
       margin-top: var(--spacing-sm);
     }
 
     .story-header-band {
-      padding-bottom: var(--spacing-md);
+      padding-bottom: var(--spacing-lg);
       margin-bottom: var(--spacing-md);
+    }
+
+    .story-header__credit {
+      position: static;
+      margin-top: var(--spacing-xs);
+      margin-bottom: 0;
     }
 
     .story-header__content {
@@ -187,7 +193,8 @@ Useful as an intro block below the top hero/nav.
 
     .subheadline {
       font-size: 16px;
-      margin-bottom: var(--spacing-xs);
+      margin-top: var(--spacing-md);
+      margin-bottom: var(--spacing-md);
     }
 
     .byline {

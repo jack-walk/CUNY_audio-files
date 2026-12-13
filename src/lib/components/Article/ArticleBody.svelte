@@ -41,8 +41,7 @@ USAGE EXAMPLE:
   /* Paragraph styling */
   .article-body :global(p) {
     margin-bottom: var(--spacing-md);
-    text-align: justify;
-    text-align-last: left;
+    text-align: left;
   }
 
   .article-body :global(p:last-child) {

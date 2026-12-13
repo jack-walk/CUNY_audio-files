@@ -197,19 +197,30 @@ Supports local files in static/ and external audio URLs.
   }
 
   @include mobile {
-    .audio-player__card {
-      grid-template-columns: 6rem minmax(0, 1fr);
+    .audio-player {
+      margin: var(--spacing-md) auto var(--spacing-lg);
+    }
+
+    .audio-player__card,
+    .audio-player__card--with-artwork {
+      grid-template-columns: minmax(0, 1fr);
       gap: var(--spacing-sm);
     }
 
-    .audio-player__card:not(.audio-player__card--with-artwork) {
-      grid-template-columns: minmax(0, 1fr);
+    .audio-player__credit {
+      text-align: left;
+    }
+
+    .audio-player__content {
+      gap: var(--spacing-sm);
+      padding-top: var(--spacing-xxs);
     }
 
     .audio-player__heading {
       align-items: flex-start;
       flex-direction: column;
       gap: var(--spacing-xxs);
+      padding-left: 0;
     }
   }
 </style>
