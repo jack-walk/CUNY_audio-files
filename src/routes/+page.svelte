@@ -44,7 +44,7 @@
   headline="Jack Walker vs. Audio Files"
   accentText="Audio Files"
   subheadline="Reporting. Producing. Hosting. Mingling. I really did it all."
-  byline="By <strong><a href='https://jackwalker.xyz'>Jack Walker</a></strong> | December TK, 2026"
+  byline="By <strong><a href='https://jackwalker.xyz'>Jack Walker</a></strong> | December 13, 2026"
   imageSrc="/photos/jack-crop-2.jpeg"
   imageAlt="Two people in a radio studio smile at the camera."
   imageCredit="Irene Adeline Milanez"
@@ -74,14 +74,14 @@
 
     <p>
       Want to learn more about my work this semester? Here’s a rundown of the
-      segments and production work I contributed to each of our six shows.
+      segments and production work I contributed to each of our six episodes.
     </p>
   </ArticleBody>
 </NarrativeRail>
 
 <section class="week-section">
   <div class="show-heading">
-    <h3 class="section-header">Show 1</h3>
+    <h3 class="section-header">Episode 1</h3>
   </div>
   <AudioPlayer
     src="/audio/home care workers.m4a"
@@ -131,7 +131,7 @@
 
 <section class="week-section">
   <div class="show-heading">
-    <h3 class="section-header">Show 2</h3>
+    <h3 class="section-header">Episode 2</h3>
   </div>
   <AudioPlayer
     title="Parents of New York trans kids left in the dark after hospital policy changes"
@@ -152,22 +152,21 @@
       <p>
         The stakes were raised for Show 2. It was time for me to host! Alongside
         the talented Olivia Sippel, I tested my hand at reading a script and
-        interviewing guests live in the studio. I contributed a pair of two-way
+        interviewing guests live in the studio. I also conducted a pair of two-way
         interviews — one on upcoming New York midterm elections, and another on
         the rise of birding as a hobby among young people.
       </p>
 
       <p>
-        I also reported one of my favorite segments I worked on this semester 
+        As a reporter, I submitted one of the best segments I worked on this semester 
         regarding New York City’s narrowing network of gender-affirming care 
         providers for transgender youth. As a part-time reporter for the LGBTQ+ news 
         publication <a href="https://www.advocate.com/authors/jack-walker"><i>The 
           Advocate</i></a>, I had been covering this topic all year, but telling this 
-          story with audio added emotional weight to what the parents told me. My 
-          coverage of two rallies for Audio Files also spurred <a href="https://www.advocate.com/health/transgender-health/nyu-langone-protest-trans-youth">multiple</a> 
+          story through audio gave it a new kind of emotional weight. My 
+          coverage of two rallies outside of major hospital facilities for Audio Files also spurred <a href="https://www.advocate.com/health/transgender-health/nyu-langone-protest-trans-youth">multiple</a> 
           <a href="https://www.advocate.com/health/transgender-health/nyu-langone-protest-photos">reporting</a> 
-          <a href="https://www.advocate.com/politics/states/newyork-presbyterian-trans-care-protest">opportunities</a> with <i>The Advocate</i> and stories that got published 
-          across LGBTQ+ outlets. I also contributed a social video for the story, which did well <a href=”https://www.instagram.com/p/De-OGXJRLsh/”>on our Instagram page</a>.
+          <a href="https://www.advocate.com/politics/states/newyork-presbyterian-trans-care-protest">opportunities</a> with <i>The Advocate</i>. I also contributed a social video for the story, <a href=”https://www.instagram.com/p/De-OGXJRLsh/”>which performed well</a>.
       </p>
 
       <p>
@@ -195,7 +194,7 @@
 
 <section class="week-section">
   <div class="show-heading">
-    <h3 class="section-header">Show 3</h3>
+    <h3 class="section-header">Episode 3</h3>
   </div>
   <AudioPlayer
     src="/audio/men-knit.m4a"
@@ -206,6 +205,12 @@
   />
   <DetailDropdown label="Role" heading="Producer and reporter">
     <ArticleBody>
+      <VerticalVideoStack
+        src="/videos/knit.mp4"
+        title="Men knitting"
+        caption="Men knitting!"
+        credit="Jack Walker"
+      />
       <p>
         Show 3 was probably my favorite of the semester! It featured the best piece 
         I worked on, and I also go to hold my favorite of all the roles I took on, 
@@ -251,7 +256,7 @@
 
 <section class="week-section">
   <div class="show-heading">
-    <h3 class="section-header">Show 4</h3>
+    <h3 class="section-header">Episode 4</h3>
   </div>
   <AudioPlayer
     src="/audio/queer-wiki.m4a"
@@ -290,7 +295,7 @@
 
 <section class="week-section">
   <div class="show-heading">
-    <h3 class="section-header">Show 5</h3>
+    <h3 class="section-header">Episode 5</h3>
   </div>
   <AudioPlayer
     title="How this indie arcade bar in Brooklyn became a queer gaming hub"
@@ -301,6 +306,14 @@
   />
   <DetailDropdown label="Role" heading="Associate producer">
     <ArticleBody>
+      <VerticalVideoStack
+        src="/videos/broker.mp4"
+        ratio="4 / 5"
+        title="A chat about broker fees"
+        caption="The broker fees two-way I produced!"
+        credit="Jack Walker"
+      />
+
       <p>
         Placeholder paragraph one for Show 5. Write about your work as
         associate producer for this episode and reporting from the Brooklyn
@@ -328,7 +341,7 @@
 
 <section class="week-section">
   <div class="show-heading">
-    <h3 class="section-header">Show 6</h3>
+    <h3 class="section-header">Episode 6</h3>
   </div>
   <AudioPlayer title="Tktk" imagePlaceholder={true} />
   <DetailDropdown label="Role" heading="Producer and reporter">
@@ -367,7 +380,8 @@
         talented classmates and colleagues</a
       >: A. Felix, Rebekah Hendricks, Charlotte Isidore, Amalia Nuñez-Pires,
       Laura Pellicer, Marianna Schultz, Olivia Sippel, Jasmine Washington, and
-      Casey Wetherbee.
+      Casey Wetherbee. Big thanks as well to our audio engineers, Chad Bernhard and 
+      Amber Goldman.
     </p>
 
     <p>

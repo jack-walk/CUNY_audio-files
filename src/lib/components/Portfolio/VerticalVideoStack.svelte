@@ -70,6 +70,19 @@ keeping article text in the right narrative rail.
 
     return src;
   }
+
+  function handleLoadedMetadata(event, explicitRatio) {
+    if (explicitRatio) return;
+    const videoEl = event.currentTarget;
+    if (videoEl?.videoWidth && videoEl?.videoHeight) {
+      videoEl
+        .closest('.video-frame')
+        ?.style.setProperty(
+          '--video-ratio',
+          `${videoEl.videoWidth} / ${videoEl.videoHeight}`
+        );
+    }
+  }
 </script>
 
 <section
@@ -118,6 +131,7 @@ keeping article text in the right narrative rail.
               playsinline
               poster={video.poster ? resolveVideoSrc(video.poster) : undefined}
               title={video.title || `Video ${i + 1}`}
+              onloadedmetadata={(e) => handleLoadedMetadata(e, video.ratio)}
             >
               <source src={resolveVideoSrc(video.src)} type="video/mp4" />
               Your browser does not support this video.
