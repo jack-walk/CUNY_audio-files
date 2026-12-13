@@ -45,7 +45,7 @@
   accentText="Audio Files"
   subheadline="Reporting. Producing. Hosting. Mingling. I really did it all."
   byline="By <strong><a href='https://jackwalker.xyz'>Jack Walker</a></strong> | December 13, 2026"
-  imageSrc="/photos/jack-crop-2.jpeg"
+  imageSrc="/photos/jack-filter-crop.jpg"
   imageAlt="Two people in a radio studio smile at the camera."
   imageCredit="Irene Adeline Milanez"
 />
