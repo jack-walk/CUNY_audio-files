@@ -166,7 +166,7 @@
           story through audio gave it a new kind of emotional weight. My 
           coverage of two rallies outside of major hospital facilities for Audio Files also spurred <a href="https://www.advocate.com/health/transgender-health/nyu-langone-protest-trans-youth">multiple</a> 
           <a href="https://www.advocate.com/health/transgender-health/nyu-langone-protest-photos">reporting</a> 
-          <a href="https://www.advocate.com/politics/states/newyork-presbyterian-trans-care-protest">opportunities</a> with <i>The Advocate</i>. I also contributed a social video for the story, <a href=”https://www.instagram.com/p/De-OGXJRLsh/”>which performed well</a>.
+          <a href="https://www.advocate.com/politics/states/newyork-presbyterian-trans-care-protest">opportunities</a> with <i>The Advocate</i>. I also contributed a social video for the story, <a href="https://www.instagram.com/p/De-OGXJRLsh/">which performed well</a>.
       </p>
 
       <p>
@@ -221,13 +221,13 @@
         For this week, I turned in a non-narrated feature about men’s knitting groups, 
         which have expanded in New York City and across the country over the years. 
         The pice also got picked up by 
-        <a href=”https://www.advocate.com/news/culture/mens-knitting-groups-nyc”><i>
+        <a href="https://www.advocate.com/news/culture/mens-knitting-groups-nyc"><i>
           The Advocate</i></a>, 
-          <a href=”https://www.them.us/culture/mens-knitting-groups-nyc”><i>Them</i></a>, 
+          <a href="https://www.them.us/culture/mens-knitting-groups-nyc"><i>Them</i></a>, 
           and the 
-          <a href=”https://www.nycitynewsservice.com/2026/11/11/these-new-yorkers-worried-that-knitting-would-make-them-less-masculine-then-they-met-the-guys/”>
+          <a href="https://www.nycitynewsservice.com/2026/11/11/these-new-yorkers-worried-that-knitting-would-make-them-less-masculine-then-they-met-the-guys/">
             <i>NYCity News Service</i></a>, which was exciting. I also contributed 
-            <a href=”https://www.instagram.com/p/DffNzWORxa3/”>a quick social media video</a> 
+            <a href="https://www.instagram.com/p/DffNzWORxa3/">a quick social media video</a> 
             for the story.
       </p>
 
@@ -282,7 +282,7 @@
         in this piece, and I think my voice for radio had improved a lot already 
         by this point in the semester. This was another piece that got picked up 
         by 
-        <a href=”https://www.advocate.com/news/culture/lgbtq-wikipedia-editor-conference-montreal”>The Advocate</a>!
+        <a href="https://www.advocate.com/news/culture/lgbtq-wikipedia-editor-conference-montreal">The Advocate</a>!
       </p>
     </ArticleBody>
   </DetailDropdown>
@@ -313,10 +313,10 @@
         I was an associate producer in Week 5, which meant pitching two-way 
         segments, booking guests and coordinating timings with our hosts and 
         producers. My two-ways focused on the proliferation of advertisements 
-        <a href=”https://www.nycitynewsservice.com/2026/11/12/can-ai-advertising-help-save-small-businesses/”>
+        <a href="https://www.nycitynewsservice.com/2026/11/12/can-ai-advertising-help-save-small-businesses/">
           generated with artificial intelligence</a> across New York City 
           restaurants, stores and small businesses, as well as real estate brokers 
-          <a href=”https://www.thecityreporter.nyc/2026/10/29/broker-fee-violations-apartment-hunt-tenants-fare-act/”>
+          <a href="https://www.thecityreporter.nyc/2026/10/29/broker-fee-violations-apartment-hunt-tenants-fare-act/">
             illegally collecting fees</a> from prospective tenants. I think that the 
             two-ways, featuring guests Jannah Khalil and Keyian Vafai, respectively, 
             turned out well. I also made a social media video of Vafai's interview with 
@@ -334,7 +334,7 @@
       </p>
 
       <p>
-        This piece got picked up by <i><a href=”gaycitynews.com”>Gay City News</a></i>, 
+        This piece got picked up by <i><a href="https://gaycitynews.com">Gay City News</a></i>, 
         with publication forthcoming!
       </p>
     </ArticleBody>
