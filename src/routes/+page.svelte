@@ -268,26 +268,21 @@
   <DetailDropdown label="Role" heading="Reporter">
     <ArticleBody>
       <p>
-        Placeholder paragraph one for Show 4. Write about how you found and
-        pitched this story on Wikipedia editors working to document LGBTQ+
-        history.
+        For Week 4, I turned a feature about a conference of LGBTQ+ Wikipedia 
+        editors and their allies in Montreal. A small group of editors took the 
+        train up from New York Penn Station, and I joined them. I am a hobbyist 
+        Wikipedia editor myself, so getting to attend the conference was really 
+        cool. Some of the photos I took of the event were featured on the Audio Files 
+        <a href="https://www.instagram.com/p/DgQCdX7I5DR/">Instagram page</a>.
       </p>
 
       <p>
-        Placeholder paragraph two for Show 4. Describe the reporting process,
-        who you interviewed, and how you translated an online editing effort
-        into an audio story.
-      </p>
-
-      <p>
-        Placeholder paragraph three for Show 4. Share any challenges or favorite
-        moments from cutting the tape and structuring the narrative.
-      </p>
-
-      <p>
-        Placeholder paragraph four for Show 4. Add any additional notes on
-        camera work, social videos, or studio contributions for this week’s
-        episode.
+        I think this piece could have benefited from a little more variety in 
+        its nat and ambi sounds. But I felt particularly proud of my tracking 
+        in this piece, and I think my voice for radio had improved a lot already 
+        by this point in the semester. This was another piece that got picked up 
+        by 
+        <a href=”https://www.advocate.com/news/culture/lgbtq-wikipedia-editor-conference-montreal”>The Advocate</a>!
       </p>
     </ArticleBody>
   </DetailDropdown>
@@ -315,25 +310,32 @@
       />
 
       <p>
-        Placeholder paragraph one for Show 5. Write about your work as
-        associate producer for this episode and reporting from the Brooklyn
-        indie arcade bar.
+        I was an associate producer in Week 5, which meant pitching two-way 
+        segments, booking guests and coordinating timings with our hosts and 
+        producers. My two-ways focused on the proliferation of advertisements 
+        <a href=”https://www.nycitynewsservice.com/2026/11/12/can-ai-advertising-help-save-small-businesses/”>
+          generated with artificial intelligence</a> across New York City 
+          restaurants, stores and small businesses, as well as real estate brokers 
+          <a href=”https://www.thecityreporter.nyc/2026/10/29/broker-fee-violations-apartment-hunt-tenants-fare-act/”>
+            illegally collecting fees</a> from prospective tenants. I think that the 
+            two-ways, featuring guests Jannah Khalil and Keyian Vafai, respectively, 
+            turned out well. I also made a social media video of Vafai's interview with 
+            host A. Felix.
       </p>
 
       <p>
-        Placeholder paragraph two for Show 5. Describe the scene and sounds you
-        captured inside the arcade and the community members you spoke with.
+        As a reporter, I turned in my final feature about an indie arcade bar in 
+        Brooklyn that has become a hotspot for LGBTQ+ gamers and game designers. 
+        The piece was held for Week 6 due to time constraints, but it was another 
+        piece I felt proud of. I was very, very experimental with the tone in the 
+        piece, as you’ll hear in its first five seconds, and think it helped 
+        capture the essence of this venue and the community that supports it. 
+        I also liked my tracking and mixing in this piece.
       </p>
 
       <p>
-        Placeholder paragraph three for Show 5. Explain how you supported the
-        show’s production workflow, guest booking, or script edits during the
-        week.
-      </p>
-
-      <p>
-        Placeholder paragraph four for Show 5. Reflect on what you learned from
-        putting this segment and episode together.
+        This piece got picked up by <i><a href=”gaycitynews.com”>Gay City News</a></i>, 
+        with publication forthcoming!
       </p>
     </ArticleBody>
   </DetailDropdown>
@@ -343,27 +345,16 @@
   <div class="show-heading">
     <h3 class="section-header">Episode 6</h3>
   </div>
-  <AudioPlayer title="Tktk" imagePlaceholder={true} />
+  <AudioPlayer title="Story forthcoming" imagePlaceholder={true} />
   <DetailDropdown label="Role" heading="Producer and reporter">
     <ArticleBody>
       <p>
-        Placeholder paragraph one for Show 6. Write about your role producing
-        and reporting for the final episode of the semester.
-      </p>
-
-      <p>
-        Placeholder paragraph two for Show 6. Describe the reporting, interviews,
-        and field audio that went into your segment for Show 6.
-      </p>
-
-      <p>
-        Placeholder paragraph three for Show 6. Share how your experience
-        producing earlier in the semester shaped how you approached the finale.
-      </p>
-
-      <p>
-        Placeholder paragraph four for Show 6. Add any closing thoughts on
-        wrapping up the live broadcast with the team.
+        I volunteered to serve as a producer one last time for Week 6, our team's boundaries 
+        episode. That meant piecing through segments held from earlier in the semester and 
+        submissions from first-semester students who provided pieces for consideration from 
+        their Fundamentals of Audio Journalism course. Per the producer responsibilities, 
+        I then determined the order of segments and communicated with our hosts before and 
+        during taping about it.
       </p>
     </ArticleBody>
   </DetailDropdown>
