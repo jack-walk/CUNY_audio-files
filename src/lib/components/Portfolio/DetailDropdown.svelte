@@ -6,11 +6,19 @@ Useful for methodology, reporting notes, or process details without
 overwhelming the primary narrative flow.
 -->
 <script>
-  let { heading, open = false, tight = false, children } = $props();
+  let { heading, label = '', open = false, tight = false, children } = $props();
 </script>
 
 <details class="detail-dropdown" class:detail-dropdown--tight={tight} {open}>
-  <summary>{heading}</summary>
+  <summary>
+    <span class="detail-summary-text">
+      {#if label}
+        <strong>{label}:</strong> {heading}
+      {:else}
+        {heading}
+      {/if}
+    </span>
+  </summary>
   <div class="detail-body">
     {@render children?.()}
   </div>
@@ -29,15 +37,19 @@ overwhelming the primary narrative flow.
     align-items: center;
     justify-content: space-between;
     gap: var(--spacing-sm);
-    font-size: var(--font-size-lg);
-    font-weight: var(--font-weight-semibold);
-    font-family: var(--font-serif);
-    letter-spacing: 0.01em;
+    font-size: 1.1rem;
+    font-weight: var(--font-weight-normal);
+    font-family: var(--font-sans);
     list-style: none;
-    color: var(--color-dark);
+    color: var(--color-text);
     padding-bottom: var(--spacing-xs);
     border-bottom: 1px dotted
       color-mix(in srgb, var(--color-medium-gray) 70%, var(--color-white));
+  }
+
+  .detail-summary-text strong {
+    font-weight: var(--font-weight-bold);
+    color: var(--color-dark);
   }
 
   summary::-webkit-details-marker {

@@ -32,6 +32,12 @@ USAGE EXAMPLE:
     color: var(--color-text);
   }
 
+  .article-body::after {
+    content: '';
+    display: table;
+    clear: both;
+  }
+
   /* Paragraph styling */
   .article-body :global(p) {
     margin-bottom: var(--spacing-md);

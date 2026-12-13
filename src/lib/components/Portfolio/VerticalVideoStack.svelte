@@ -11,10 +11,45 @@ keeping article text in the right narrative rail.
 
   let {
     videos = [], // [{ src, title, poster, embed, image, caption, ratio }]
+    src = '',
+    title = '',
+    poster = '',
+    embed = false,
+    image = false,
+    href = '',
+    caption = '',
+    credit = '',
+    ratio = '',
+    cover = true,
+    lightFrame = false,
+    darkFrame = false,
     overlayMedia = false,
-    mediaTopOffset = '0',
+    mediaTopOffset = '0.5rem',
     children,
   } = $props();
+
+  const resolvedVideos = $derived(
+    videos.length > 0
+      ? videos
+      : src
+        ? [
+            {
+              src,
+              title,
+              poster,
+              embed,
+              image,
+              href,
+              caption,
+              credit,
+              ratio,
+              cover,
+              lightFrame,
+              darkFrame,
+            },
+          ]
+        : []
+  );
 
   const hasContent = $derived(Boolean(children));
 
@@ -45,7 +80,7 @@ keeping article text in the right narrative rail.
   aria-label="Vertical video highlights"
 >
   <aside class="video-stack" aria-label="Featured videos">
-    {#each videos as video, i (video.src ?? i)}
+    {#each resolvedVideos as video, i (video.src ?? i)}
       <figure class="video-card">
         <div
           class="video-frame"
@@ -118,6 +153,13 @@ keeping article text in the right narrative rail.
     margin: var(--spacing-md) auto;
     padding-bottom: 0;
     display: block;
+  }
+
+  .video-stack-rail[data-has-content='false'] {
+    width: auto;
+    margin: 0;
+    float: left;
+    margin: var(--media-top-offset) var(--spacing-lg) var(--spacing-sm) 0;
   }
 
   .video-stack-rail[data-has-content='true'] {
@@ -281,7 +323,8 @@ keeping article text in the right narrative rail.
     }
 
     .video-stack-rail[data-has-content='true']:not([data-overlay-media='true'])
-      .video-stack {
+      .video-stack,
+    .video-stack-rail[data-has-content='false'] {
       float: none;
       margin: 0 auto var(--spacing-sm);
     }

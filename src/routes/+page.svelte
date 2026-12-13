@@ -2,6 +2,7 @@
   import ArticleBody from '$lib/components/Article/ArticleBody.svelte';
   import AudioPlayer from '$lib/components/Media/AudioPlayer.svelte';
   import Image from '$lib/components/Media/Image.svelte';
+  import DetailDropdown from '$lib/components/Portfolio/DetailDropdown.svelte';
   import NarrativeRail from '$lib/components/Portfolio/NarrativeRail.svelte';
   import StoryHeader from '$lib/components/Portfolio/StoryHeader.svelte';
   import VerticalVideoStack from '$lib/components/Portfolio/VerticalVideoStack.svelte';
@@ -29,14 +30,6 @@
       href: 'https://www.advocate.com/news/culture/act-up-oral-history-project',
     },
   ];
-
-  const loremParagraphs = [
-    'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.',
-    'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus consequat sem quis magna tincidunt, at fermentum erat consequat. Praesent sed ligula sit amet justo gravida tincidunt, vitae malesuada enim. Curabitur vel risus eu nibh eleifend tempor, et interdum massa lacinia.',
-    'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi, sed posuere metus quis arcu tincidunt dignissim. Aliquam erat volutpat; integer pellentesque neque sed velit accumsan, vitae tristique nisl finibus. Morbi ullamcorper enim at libero suscipit, ut commodo ipsum vulputate.',
-    'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent faucibus nibh vel sapien feugiat, vitae vulputate velit aliquet. Suspendisse potenti; nam feugiat purus ac erat pulvinar, sit amet congue quam malesuada. Aenean blandit tortor eu tortor luctus, non tincidunt nunc fringilla.',
-    'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec at tellus nec quam consequat interdum a non libero. Quisque tempor mauris vitae augue bibendum, in consectetur lorem vestibulum. Etiam dignissim nisl sed mi pharetra, vel pellentesque justo consequat, et porttitor erat vehicula.',
-  ];
 </script>
 
 <svelte:head>
@@ -60,8 +53,28 @@
 <NarrativeRail align="wide" compact={true}>
   <ArticleBody>
     <p>
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
-      tempor incididunt ut labore et dolore magna aliqua.
+      For the past four months, I’ve capped off my graduate studies as a student
+      staff member on the radio news magazine <a
+        href="https://www.audiofilespodcast.com/">Audio Files</a
+      >. The show is part of Audio News Magazine, the uppermost course on the
+      <a
+        href="https://www.journalism.cuny.edu/future-students/academic-programs/specialties/audio-journalism/"
+        >audio journalism track</a
+      > at the Craig Newmark Graduate School of Journalism at CUNY.
+    </p>
+
+    <p>
+      Taking part in the class has meant supporting the show’s operations on a
+      weekly basis. I’ve reported five news stories; produced two episodes;
+      coordinated a pair of on-air interviews; created seven <a
+        href="https://www.instagram.com/audiofiles/">social media posts</a
+      >; helped report one vox pop segment; operated our studio cameras whenever I 
+      can; and hosted one episode of the show myself.
+    </p>
+
+    <p>
+      Want to learn more about my work this semester? Here’s a rundown of the
+      segments and production work I contributed to each of our six shows.
     </p>
   </ArticleBody>
 </NarrativeRail>
@@ -71,17 +84,49 @@
     <h3 class="section-header">Show 1</h3>
   </div>
   <AudioPlayer
-    title="Tktk"
+    src="/audio/home care workers.m4a"
+    title="New York home care workers urge council to ban 24-hour shifts"
     imageSrc="/photos/home-care 2.JPG"
     imageAlt="Home care scene."
     imageCredit="Jack Walker"
   />
-  <ArticleBody>
-    <p><strong>Role:</strong> Reporter</p>
-    {#each loremParagraphs as paragraph (paragraph)}
-      <p>{paragraph}</p>
-    {/each}
-  </ArticleBody>
+  <DetailDropdown label="Role" heading="Reporter">
+    <ArticleBody>
+      <p>
+        The start of Audio Files was tricky for me because it coincided with the
+        end of
+        <a href="https://jack-walk.github.io/CUNY_reuters-internship/"
+          >my summer internship at Reuters</a
+        >. I started small, taking as my first assignment a daybook story, or a
+        shorter segment focused on event coverage.
+      </p>
+
+      <p>
+        I journeyed to New York City Hall to attend a rally held by home care
+        workers and their advocates. The group was calling upon the New York
+        City Council and its speaker, Julie Menin, to ban agencies from
+        assigning home care workers on 24-hour shifts. The worker I
+        interviewed for the piece described these shifts as grueling and
+        disruptive to daily life, but the city council has stalled on taking
+        action against the practice.
+      </p>
+
+      <p>
+        There was a learning curve to recording field sounds and thinking like
+        an audio journalist again. I think this shows in the piece, because it’s
+        not as sound rich as it could be. In all, this was probably my least
+        favorite piece of the semester. Still, it was quite cool to dive back
+        into audio reporting and air my piece, making me excited for the weeks
+        ahead.
+      </p>
+
+      <p>
+        (<b>P.S.</b> During our live show, I served as a camera operator! and recorded
+        our hosts conducting two-way interviews. Then I made three videos for social
+        using the video I shot!)
+      </p>
+    </ArticleBody>
+  </DetailDropdown>
 </section>
 
 <section class="week-section">
@@ -89,59 +134,63 @@
     <h3 class="section-header">Show 2</h3>
   </div>
   <AudioPlayer
-    title="Tktk"
+    title="Parents of New York trans kids left in the dark after hospital policy changes"
+    src="/audio/gender-affirming-care.m4a"
     imageSrc="/photos/care-rally 2.JPG"
     imageAlt="A care rally in progress."
     imageCredit="Jack Walker"
   />
-  <ArticleBody>
-    <p><strong>Role:</strong> Host and reporter</p>
-    {#each loremParagraphs as paragraph (paragraph)}
-      <p>{paragraph}</p>
-    {/each}
-  </ArticleBody>
-  <VerticalVideoStack
-    mediaTopOffset="0.5rem"
-    videos={[
-      {
-        title: 'A chat about birding',
-        src: '/videos/birding.mp4',
-        cover: true,
-        caption: 'Talking about BIRDS!',
-        credit: 'Marianna Schultz',
-      },
-    ]}
-  >
+  <DetailDropdown label="Role" heading="Host and reporter">
     <ArticleBody>
-      <h3 class="section-header">Automating charts</h3>
+      <VerticalVideoStack
+        src="/videos/birding.mp4"
+        title="A chat about birding"
+        caption="Talking about BIRDS!"
+        credit="Marianna Schultz"
+      />
+
       <p>
-        The main focus of my internship was chart automation. My team wrote code
-        that generated graphics with the latest figures from live-updating
-        datasets. This helped reporters embed up-to-date charts into their
-        stories with the press of a button.
+        The stakes were raised for Show 2. It was time for me to host! Alongside
+        the talented Olivia Sippel, I tested my hand at reading a script and
+        interviewing guests live in the studio. I contributed a pair of two-way
+        interviews — one on upcoming New York midterm elections, and another on
+        the rise of birding as a hobby among young people.
       </p>
+
       <p>
-        To do this, I wrote Python scripts that piped data into Datawrapper's
-        API, generating charts for stock values, ETF sales, SPAC growth and more
-        on demand. I also pulled API data to power several charts, like measles
-        case numbers and CO2 readings collected at the Mauna Loa monitoring site
-        in Hawai’i.
+        I also reported one of my favorite segments I worked on this semester 
+        regarding New York City’s narrowing network of gender-affirming care 
+        providers for transgender youth. As a part-time reporter for the LGBTQ+ news 
+        publication <a href="https://www.advocate.com/authors/jack-walker"><i>The 
+          Advocate</i></a>, I had been covering this topic all year, but telling this 
+          story with audio added emotional weight to what the parents told me. My 
+          coverage of two rallies for Audio Files also spurred <a href="https://www.advocate.com/health/transgender-health/nyu-langone-protest-trans-youth">multiple</a> 
+          <a href="https://www.advocate.com/health/transgender-health/nyu-langone-protest-photos">reporting</a> 
+          <a href="https://www.advocate.com/politics/states/newyork-presbyterian-trans-care-protest">opportunities</a> with <i>The Advocate</i> and stories that got published 
+          across LGBTQ+ outlets. I also contributed a social video for the story, which did well <a href=”https://www.instagram.com/p/De-OGXJRLsh/”>on our Instagram page</a>.
       </p>
+
       <p>
-        I took the lead on graphics for <a
-          href="https://www.reuters.com/markets/global-markets-technicals-2026-07-13/"
-          target="_blank"
-          rel="noopener noreferrer">Mapping the Market</a
-        >, a daily financial column, and contributed charts to
-        <a
-          href="https://www.youtube.com/playlist?list=PLZhRxE9191zNaeyyMWJM0OL4QE__u0q6u"
-          target="_blank"
-          rel="noopener noreferrer">Econ World</a
-        >, a Reuters finance podcast. Meanwhile, I helped manage an extensive
-        database of existing pipelines.
+        It would have been great to hear from trans youth directly for this piece, but we 
+        came across some real resistance from parents and advocates. It was a sobering 
+        reminder of the safety concerns transgender Americans and their loved ones are 
+        facing right now, and made me reflect on the relationship between the news media and 
+        queer youth, and the importance of serving marginalized communities like ours 
+        through thoughtful and compassionate reporting — even if that means brushing up 
+        against boundaries in the reporting process.
       </p>
+
     </ArticleBody>
-  </VerticalVideoStack>
+
+    <div class="dropdown-image">
+      <Image
+        src="/photos/in-the-stu-2.jpeg"
+        alt="Me and Olivia."
+        credit="Jack Walker"
+        size="full"
+      />
+    </div>
+  </DetailDropdown>
 </section>
 
 <section class="week-section">
@@ -149,17 +198,55 @@
     <h3 class="section-header">Show 3</h3>
   </div>
   <AudioPlayer
-    title="Tktk"
+    src="/audio/men-knit.m4a"
+    title="Men’s knitting circles stitch new expressions of masculinity"
     imageSrc="/photos/men-knit 2.JPG"
     imageAlt="Men gathered for a knitting group."
     imageCredit="Jack Walker"
   />
-  <ArticleBody>
-    <p><strong>Role:</strong> Producer and reporter</p>
-    {#each loremParagraphs as paragraph (paragraph)}
-      <p>{paragraph}</p>
-    {/each}
-  </ArticleBody>
+  <DetailDropdown label="Role" heading="Producer and reporter">
+    <ArticleBody>
+      <p>
+        Show 3 was probably my favorite of the semester! It featured the best piece 
+        I worked on, and I also go to hold my favorite of all the roles I took on, 
+        producer.
+      </p>
+
+      <p>
+        For this week, I turned in a non-narrated feature about men’s knitting groups, 
+        which have expanded in New York City and across the country over the years. 
+        The pice also got picked up by 
+        <a href=”https://www.advocate.com/news/culture/mens-knitting-groups-nyc”><i>
+          The Advocate</i></a>, 
+          <a href=”https://www.them.us/culture/mens-knitting-groups-nyc”><i>Them</i></a>, 
+          and the 
+          <a href=”https://www.nycitynewsservice.com/2026/11/11/these-new-yorkers-worried-that-knitting-would-make-them-less-masculine-then-they-met-the-guys/”>
+            <i>NYCity News Service</i></a>, which was exciting. I also contributed 
+            <a href=”https://www.instagram.com/p/DffNzWORxa3/”>a quick social media video</a> 
+            for the story.
+      </p>
+
+      <p>
+        I thought this was an especially strong piece, because I had so many interviews to 
+        choose from that it gave the story a diversity of voices. That lended itself 
+        especially well to reporting on men’s knitting groups as a widening trend, and 
+        gave character to the types of people who frequent these group events. This was also 
+        the first time I experimented with music in an audio piece and stacking multiple 
+        voices into a single montage, which I think turned out well. I also 
+        thought the story did a good job diving into the emotional significance of the 
+        groups, especially for their LGBTQ+ members, despite the fun nature of the story.
+      </p>
+
+      <p>
+        As producer, I helped coordinate the show in the week leading up to it and when we 
+        were recording in the studio. I worked with our sound engineers to coordinate the 
+        timing of segments, and maintained communication with the week’s talented hosts, 
+        Rebekah Hendricks and Jasmine Washington, to keep them informed on timing and what 
+        was happening behind the scenes. I really liked this role, so much so that I 
+        volunteered to take it on again in Week 6!
+      </p>
+    </ArticleBody>
+  </DetailDropdown>
 </section>
 
 <section class="week-section">
@@ -167,17 +254,38 @@
     <h3 class="section-header">Show 4</h3>
   </div>
   <AudioPlayer
-    title="Tktk"
+    src="/audio/queer-wiki.m4a"
+    title="These Wikipedia editors are fighting to preserve LGBTQ+ history online"
     imageSrc="/photos/baby-globe 2.jpg"
     imageAlt="A baby beside a globe."
     imageCredit="Jack Walker"
   />
-  <ArticleBody>
-    <p><strong>Role:</strong> Reporter</p>
-    {#each loremParagraphs as paragraph (paragraph)}
-      <p>{paragraph}</p>
-    {/each}
-  </ArticleBody>
+  <DetailDropdown label="Role" heading="Reporter">
+    <ArticleBody>
+      <p>
+        Placeholder paragraph one for Show 4. Write about how you found and
+        pitched this story on Wikipedia editors working to document LGBTQ+
+        history.
+      </p>
+
+      <p>
+        Placeholder paragraph two for Show 4. Describe the reporting process,
+        who you interviewed, and how you translated an online editing effort
+        into an audio story.
+      </p>
+
+      <p>
+        Placeholder paragraph three for Show 4. Share any challenges or favorite
+        moments from cutting the tape and structuring the narrative.
+      </p>
+
+      <p>
+        Placeholder paragraph four for Show 4. Add any additional notes on
+        camera work, social videos, or studio contributions for this week’s
+        episode.
+      </p>
+    </ArticleBody>
+  </DetailDropdown>
 </section>
 
 <section class="week-section">
@@ -185,17 +293,37 @@
     <h3 class="section-header">Show 5</h3>
   </div>
   <AudioPlayer
-    title="Tktk"
+    title="How this indie arcade bar in Brooklyn became a queer gaming hub"
+    src="/audio/queer arcades.wav"
     imageSrc="/photos/girls-game 2.JPG"
     imageAlt="Girls at a game."
     imageCredit="Jack Walker"
   />
-  <ArticleBody>
-    <p><strong>Role:</strong> Associate Producer</p>
-    {#each loremParagraphs as paragraph (paragraph)}
-      <p>{paragraph}</p>
-    {/each}
-  </ArticleBody>
+  <DetailDropdown label="Role" heading="Associate producer">
+    <ArticleBody>
+      <p>
+        Placeholder paragraph one for Show 5. Write about your work as
+        associate producer for this episode and reporting from the Brooklyn
+        indie arcade bar.
+      </p>
+
+      <p>
+        Placeholder paragraph two for Show 5. Describe the scene and sounds you
+        captured inside the arcade and the community members you spoke with.
+      </p>
+
+      <p>
+        Placeholder paragraph three for Show 5. Explain how you supported the
+        show’s production workflow, guest booking, or script edits during the
+        week.
+      </p>
+
+      <p>
+        Placeholder paragraph four for Show 5. Reflect on what you learned from
+        putting this segment and episode together.
+      </p>
+    </ArticleBody>
+  </DetailDropdown>
 </section>
 
 <section class="week-section">
@@ -203,41 +331,54 @@
     <h3 class="section-header">Show 6</h3>
   </div>
   <AudioPlayer title="Tktk" imagePlaceholder={true} />
-  <ArticleBody>
-    <p><strong>Role:</strong> Producer and reporter</p>
-    {#each loremParagraphs as paragraph (paragraph)}
-      <p>{paragraph}</p>
-    {/each}
-  </ArticleBody>
+  <DetailDropdown label="Role" heading="Producer and reporter">
+    <ArticleBody>
+      <p>
+        Placeholder paragraph one for Show 6. Write about your role producing
+        and reporting for the final episode of the semester.
+      </p>
+
+      <p>
+        Placeholder paragraph two for Show 6. Describe the reporting, interviews,
+        and field audio that went into your segment for Show 6.
+      </p>
+
+      <p>
+        Placeholder paragraph three for Show 6. Share how your experience
+        producing earlier in the semester shaped how you approached the finale.
+      </p>
+
+      <p>
+        Placeholder paragraph four for Show 6. Add any closing thoughts on
+        wrapping up the live broadcast with the team.
+      </p>
+    </ArticleBody>
+  </DetailDropdown>
 </section>
 
 <section class="summary-section">
   <ArticleBody>
-    <h3 class="section-header">Summary</h3>
+    <h3 class="section-header">Au revior, Audio Files</h3>
+    <p>
+      It has been a privilege to strengthen my audio reporting and production
+      skills with the support of our dedicated professors, Richard Yeh and
+      Reynaldo Leaños Jr., and my
+      <a href="https://www.audiofilespodcast.com/2026-team/">
+        talented classmates and colleagues</a
+      >: A. Felix, Rebekah Hendricks, Charlotte Isidore, Amalia Nuñez-Pires,
+      Laura Pellicer, Marianna Schultz, Olivia Sippel, Jasmine Washington, and
+      Casey Wetherbee.
+    </p>
+
+    <p>
+      Taking this course has reaffirmed my interest in working in public media,
+      and allowed me to explore more deeply audio production skills that I had
+      only scratched the surface of in my early career. I'm excited to take all
+      that I have learned into my future work as a multimedia journalist, and
+      feel deep gratitude to both my university and the Audio Files team for
+      showing me the way.
+    </p>
   </ArticleBody>
-  <VerticalVideoStack
-    mediaTopOffset="0.5rem"
-    videos={[
-      {
-        title: 'Gender-affirming care rally',
-        src: '/videos/trans-care.mp4',
-        cover: true,
-        caption: 'A rally for gender-affirming care.',
-        credit: 'Jack Walker',
-      },
-    ]}
-  >
-    <ArticleBody>
-      <p>
-        I also developed an embed that allowed our homepage team to feature two
-        charts side by side. Check out the <a
-          href="https://www.reuters.com/world/us/elections/"
-          target="_blank"
-          rel="noopener noreferrer">Reuters midterm elections page</a
-        > to see my code in action!
-      </p>
-    </ArticleBody>
-  </VerticalVideoStack>
 </section>
 
 <div class="closing-image">
@@ -255,6 +396,31 @@
   .week-section {
     width: min(100% - (var(--spacing-md) * 2), var(--max-width-narrative));
     margin: var(--spacing-xl) auto;
+    padding: var(--spacing-md);
+    border: var(--border-width-thin) solid var(--color-border);
+    border-radius: var(--border-radius-sm);
+  }
+
+  .week-section :global(.detail-dropdown) {
+    margin-bottom: 0;
+  }
+
+  .week-section :global(.detail-body) {
+    padding-bottom: 0;
+  }
+
+  .week-section :global(.article-body > :last-child) {
+    margin-bottom: 0;
+  }
+
+  .dropdown-image {
+    max-width: 30rem;
+    margin: 0 auto;
+    padding-top: var(--spacing-lg);
+  }
+
+  .dropdown-image :global(.image-figure) {
+    margin: 0;
   }
 
   .summary-section {
@@ -286,8 +452,8 @@
     margin-bottom: 4rem !important;
   }
 
-  .week-section :global(.video-stack-rail),
-  .summary-section :global(.video-stack-rail) {
+  .week-section :global(.video-stack-rail[data-has-content='true']),
+  .summary-section :global(.video-stack-rail[data-has-content='true']) {
     width: 100%;
   }
 </style>

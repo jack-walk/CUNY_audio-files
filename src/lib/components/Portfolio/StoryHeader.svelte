@@ -89,8 +89,8 @@ Useful as an intro block below the top hero/nav.
     display: block;
     border-width: 4px;
     border-style: outset;
-    border-color: #d64000 var(--color-cuny-blue-dark)
-      var(--color-cuny-blue-dark) #d64000;
+    border-color: #aa8fe0 var(--color-cuny-blue-dark)
+      var(--color-cuny-blue-dark) #aa8fe0;
     padding: 5px;
     background: var(--color-white);
     object-fit: cover;
@@ -117,7 +117,7 @@ Useful as an intro block below the top hero/nav.
   }
 
   .headline-accent {
-    color: #d64000;
+    color: #aa8fe0;
   }
 
   .story-header__credit {

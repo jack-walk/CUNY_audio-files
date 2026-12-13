@@ -145,23 +145,32 @@ Supports local files in static/ and external audio URLs.
   }
 
   .audio-player__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: center;
+    gap: var(--spacing-xs);
+    padding-top: var(--spacing-xxs);
     min-width: 0;
+    width: 100%;
   }
 
   .audio-player__heading {
     display: flex;
     align-items: baseline;
-    justify-content: space-between;
+    justify-content: flex-start;
     gap: var(--spacing-sm);
-    margin-bottom: var(--spacing-xxs);
+    margin: 0;
+    padding-left: 1.25rem;
   }
 
   .audio-player__title {
     margin: 0;
     font-family: var(--font-serif);
-    font-size: var(--font-size-base);
-    font-weight: 700;
+    font-size: var(--font-size-3xl);
+    font-weight: var(--font-weight-medium);
     line-height: var(--leading-snug);
+    text-align: left;
   }
 
   a {
@@ -172,7 +181,7 @@ Supports local files in static/ and external audio URLs.
   audio {
     display: block;
     width: 100%;
-    height: 2.25rem;
+    height: 3.375rem;
   }
 
   .audio-player__placeholder {

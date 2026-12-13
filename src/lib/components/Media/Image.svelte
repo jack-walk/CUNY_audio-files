@@ -94,9 +94,8 @@ USAGE EXAMPLE:
   .caption-container {
     display: flex;
     flex-direction: column;
-    gap: var(--spacing-xs);
-    padding-top: var(--spacing-xs);
-    margin-top: var(--spacing-xs);
+    gap: var(--spacing-xxs);
+    margin-top: var(--spacing-xxs);
   }
 
   .caption {
