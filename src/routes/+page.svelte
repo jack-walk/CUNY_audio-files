@@ -144,6 +144,7 @@
     <ArticleBody>
       <VerticalVideoStack
         src="/videos/birding.mp4"
+        poster="/videos/birding-poster.jpg"
         title="A chat about birding"
         caption="Talking about BIRDS!"
         credit="Marianna Schultz"
@@ -207,6 +208,7 @@
     <ArticleBody>
       <VerticalVideoStack
         src="/videos/knit.mp4"
+        poster="/videos/knit-poster.jpg"
         title="Men knitting"
         caption="Men knitting!"
         credit="Jack Walker"
@@ -303,6 +305,7 @@
     <ArticleBody>
       <VerticalVideoStack
         src="/videos/broker.mp4"
+        poster="/videos/broker-poster.jpg"
         ratio="4 / 5"
         title="A chat about broker fees"
         caption="The broker fees two-way I produced!"

@@ -71,6 +71,15 @@ keeping article text in the right narrative rail.
     return src;
   }
 
+  function resolveVideoPlaybackSrc(video) {
+    const resolved = resolveVideoSrc(video.src);
+    if (!resolved) return '';
+    if (!video.poster && !resolved.includes('#')) {
+      return `${resolved}#t=0.001`;
+    }
+    return resolved;
+  }
+
   function handleLoadedMetadata(event, explicitRatio) {
     if (explicitRatio) return;
     const videoEl = event.currentTarget;
@@ -133,7 +142,7 @@ keeping article text in the right narrative rail.
               title={video.title || `Video ${i + 1}`}
               onloadedmetadata={(e) => handleLoadedMetadata(e, video.ratio)}
             >
-              <source src={resolveVideoSrc(video.src)} type="video/mp4" />
+              <source src={resolveVideoPlaybackSrc(video)} type="video/mp4" />
               Your browser does not support this video.
             </video>
           {/if}
