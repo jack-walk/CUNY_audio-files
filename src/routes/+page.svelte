@@ -337,8 +337,7 @@
       </p>
 
       <p>
-        This piece got picked up by <i><a href="https://gaycitynews.com">Gay City News</a></i>, 
-        with publication forthcoming!
+        This piece got published in <i><a href="https://gaycitynews.com/indie-arcade-bar-brooklyn-queer-gaming-hub/">Gay City News</a></i>!
       </p>
     </ArticleBody>
   </DetailDropdown>
