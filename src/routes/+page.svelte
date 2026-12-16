@@ -294,6 +294,13 @@
   <div class="show-heading">
     <h3 class="section-header">Episode 5</h3>
   </div>
+  <AudioPlayer
+    title="How this indie arcade bar in Brooklyn became a queer gaming hub"
+    src="/audio/queer arcades.wav"
+    imageSrc="/photos/girls-game 2.JPG"
+    imageAlt="Girls at a game."
+    imageCredit="Jack Walker"
+  />
   <DetailDropdown label="Role" heading="Associate producer">
     <ArticleBody>
       <VerticalVideoStack
@@ -318,31 +325,6 @@
             turned out well. I also made a social media video of Vafai's interview with 
             host A. Felix.
       </p>
-    </ArticleBody>
-  </DetailDropdown>
-</section>
-
-<section class="week-section">
-  <div class="show-heading">
-    <h3 class="section-header">Episode 6</h3>
-  </div>
-    <AudioPlayer
-    title="How this indie arcade bar in Brooklyn became a queer gaming hub"
-    src="/audio/queer arcades.wav"
-    imageSrc="/photos/girls-game 2.JPG"
-    imageAlt="Girls at a game."
-    imageCredit="Jack Walker"
-  />
-  <DetailDropdown label="Role" heading="Producer and reporter">
-    <ArticleBody>
-      <p>
-        I volunteered to serve as a producer one last time for Week 6, our team's boundaries 
-        episode. That meant piecing through segments held from earlier in the semester and 
-        submissions from first-semester students who provided pieces for consideration from 
-        their Fundamentals of Audio Journalism course. Per the producer responsibilities, 
-        I then determined the order of segments and communicated with our hosts before and 
-        during taping about it.
-      </p>
 
       <p>
         As a reporter, I turned in my final feature about an indie arcade bar in 
@@ -356,6 +338,36 @@
 
       <p>
         This piece got published in <i><a href="https://gaycitynews.com/indie-arcade-bar-brooklyn-queer-gaming-hub/">Gay City News</a></i>!
+      </p>
+    </ArticleBody>
+  </DetailDropdown>
+</section>
+
+<section class="week-section">
+  <div class="show-heading">
+    <h3 class="section-header">Episode 6</h3>
+  </div>
+    <AudioPlayer
+    title="Audio Files celebrates 15th anniversary"
+    src="/audio/15th-ann-VOX-POP-01.wav"
+    imageSrc="/photos/audio-files-bday.JPG"
+    imageAlt="Audio Files party."
+    imageCredit="Jack Walker"
+  />
+  <DetailDropdown label="Role" heading="Producer and reporter">
+    <ArticleBody>
+      <p>
+        I volunteered to serve as a producer one last time for Week 6, our team's boundaries 
+        episode. That meant piecing through segments held from earlier in the semester and 
+        submissions from first-semester students who provided pieces for consideration from 
+        their Fundamentals of Audio Journalism course. I corralled all of the final assignments
+        into a script for the last show, and then directed our hosts live in the studio.
+      </p>
+
+      <p>
+        As a final sidequest for myself, I turned a vox pop segment about Audio Files celebrating
+        its 15th birthday. I interviewed alums of the show and our supporters about their favorite
+        Audio Files memory. A quick piece but a fun one!
       </p>
     </ArticleBody>
   </DetailDropdown>
