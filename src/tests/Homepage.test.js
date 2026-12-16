@@ -1,8 +1,17 @@
 import { describe, it, expect } from 'vitest';
 import { render } from '@testing-library/svelte';
+import { readdirSync } from 'node:fs';
 import Homepage from '../routes/+page.svelte';
 
 describe('Homepage', () => {
+  it('references the anniversary artwork with the exact static filename', () => {
+    const { getByAltText } = render(Homepage);
+    const src = getByAltText('Audio Files party.').getAttribute('src');
+
+    expect(src).toBe('/photos/audio-files-bday.jpg');
+    expect(readdirSync('static/photos')).toContain(src.split('/').pop());
+  });
+
   it('renders the reporting links as absolute external URLs', () => {
     const { container } = render(Homepage);
     const hrefs = Array.from(container.querySelectorAll('a[href]'), (link) =>
