@@ -350,7 +350,7 @@
     <AudioPlayer
     title="Audio Files celebrates 15th anniversary"
     src="/audio/15th-ann-VOX-POP-01.wav"
-    imageSrc="/photos/audio-files-bday.JPG"
+    imageSrc="/photos/audio-files-bday.jpg"
     imageAlt="Audio Files party."
     imageCredit="Jack Walker"
   />
