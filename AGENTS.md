@@ -186,10 +186,9 @@ that agents should prefer over generic alternatives:
 request:
 
 1. `npm ci`
-2. `npm run test`
-3. `npm run build` with `BASE_PATH=/<repo-name>`
-4. `npm run build-storybook` into `build/storybook/`
-5. Uploads `build/` to GitHub Pages (only on `main`, not PRs)
+2. `npm run build` with `BASE_PATH=/<repo-name>`
+3. `npm run build-storybook` into `build/storybook/`
+4. Uploads `build/` to GitHub Pages (only on `main`, not PRs)
 
 For the deploy to work, the repo owner must set **Settings → Pages → Source**
 to **GitHub Actions**.
